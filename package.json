@@ -7,7 +7,7 @@
     "knowledge:update": "node scripts/update-knowledge.js"
   },
   "dependencies": {
-    "mammoth": "1.13.0",
+    "mammoth": "1.13.1",
     "pdf-parse": "1.1.4"
   }
 }
